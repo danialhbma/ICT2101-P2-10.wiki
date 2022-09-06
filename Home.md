@@ -5,7 +5,10 @@ The second task is to set up your team’s wiki on GitHub. Provide an introducti
 
 Roles:
 TEAM LEAD/FRONT END DEVELOPER: Danial
+
 FULL-STACK DEVELOPER: Jeriel
+
 QA ENGINEER/UIUX DESIGNER: Jansen
+
 TECH LEAD (Architect)/BACK-END DEVELOPER: XY
 
