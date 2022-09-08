@@ -1,6 +1,6 @@
-Welcome to the ICT-2101-P2-10 wiki!
+Welcome to the ICT2101 P2-10 wiki!
 
-The second task is to set up your team’s wiki on GitHub. Provide an introduction of your group’s project and how your team intends to address the problem in your project. You should use the wiki page to document the updates of your project
+We are a group of students currently taking ICT2101 in AY 22/23, hoping to 
 
 
 Roles:
